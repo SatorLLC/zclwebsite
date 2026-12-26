@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INVITE ZLM | Zelda Lewis</title>
+  <meta name="description" content="Invite Zelda C. Lewis & Zelda Lewis Ministries to your church worship service, revival, panel, or conference.">
+  <meta property="og:title" content="INVITE ZLM | Zelda Lewis">
+  <meta property="og:description" content="Invite Zelda C. Lewis & Zelda Lewis Ministries to your church worship service, revival, panel, or conference.">
+  <meta property="og:url" content="https://zlmin.com/invite-zlm/">
+  <meta property="og:site_name" content="Zelda Lewis">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zlmin.com/images/home-hero.webp">
+  <link rel="canonical" href="https://zlmin.com/invite-zlm/">
+  <link rel="icon" href="/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Nunito+Sans:ital,wght@0,300;0,800;1,300&family=Open+Sans:wght@400;700&family=Oswald:wght@400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to Main Content</a>
+  <header class="site-header">
+    <div class="stage">
+      <a class="logo" href="/">ZELDA C. LEWIS</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav">
+        <a href="/">HOME</a>
+        <a href="/about/">ABOUT</a>
+        <a href="/bloom-brunch/">BLOOM BRUNCH</a>
+        <a href="/invite-zlm/" aria-current="page">INVITE ZLM</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="invite-hero">
+      <img class="cover" src="/images/invite-hero.webp" alt="Invite Zelda C. Lewis &amp; ZLM Ministries" fetchpriority="high">
+      <svg class="divider" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 Q720 380 1440 0 L1440 190 L0 190 Z" fill="#1E6570" fill-opacity="0.7"/></svg>
+    </section>
+
+    <section class="invite-body">
+      <div class="stage">
+        <p class="intro">We are honored by your interest in inviting <b>Zelda C. Lewis</b> &amp; <b>Zelda Lewis Ministries</b>! With great expectation, we look forward to what God will do in our time together. It is always a blessing to witness lives transformed, faith ignited, and the power of God revealed. Please complete the form below, and a team member will respond regarding availability. We are grateful in advance for this divine connection and pray for His will to be done in every encounter!</p>
+        <p class="note">Please complete the form in its entirety and our team will reply within a few days. Thank you.</p>
+
+        <form class="form-card" name="invite-zlm" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="invite-zlm">
+          <p class="hp"><label>Leave empty <input name="bot-field"></label></p>
+          <fieldset class="field radio-list">
+            <legend>Type of Request</legend>
+            <label><input type="radio" name="request-type" value="Church Worship Service"> Church Worship Service</label>
+            <label><input type="radio" name="request-type" value="Revival Speaker"> Revival Speaker</label>
+            <label><input type="radio" name="request-type" value="Panelist"> Panelist</label>
+            <label><input type="radio" name="request-type" value="Conference Speaker"> Conference Speaker</label>
+          </fieldset>
+          <div class="field"><label for="i-org">Church/Organization Name *</label><input id="i-org" type="text" name="organization-name" required></div>
+          <div class="field"><label for="i-web">Church/ Organization Website (URL) *</label><input id="i-web" type="text" name="organization-website" required></div>
+          <div class="field"><label for="i-addr">Church/Organization Physical Address *</label><textarea id="i-addr" name="organization-address" required></textarea></div>
+          <div class="field"><label for="i-social">Church/Organization Social Media Page (URL) *</label><input id="i-social" type="text" name="organization-social" required></div>
+          <div class="field"><label for="i-contact">Contact Name (person completing form) *</label><input id="i-contact" type="text" name="contact-name" required></div>
+          <div class="field"><label for="i-email">Contact Email Address  *</label><input id="i-email" type="email" name="contact-email" required></div>
+          <div class="field"><label for="i-phone">Contact Phone (include ext if applicable) *</label><input id="i-phone" type="tel" name="contact-phone" required></div>
+          <fieldset class="field">
+            <legend>Date of Request *</legend>
+            <div class="field-row date-row">
+              <div class="field month"><label class="sr-only" for="i-month">Month</label><select id="i-month" name="date-month" required><option value="" disabled selected>Month</option><option>January</option><option>February</option><option>March</option><option>April</option><option>May</option><option>June</option><option>July</option><option>August</option><option>September</option><option>October</option><option>November</option><option>December</option></select></div>
+              <div class="field"><label class="sr-only" for="i-day">Day</label><input id="i-day" name="date-day" type="number" min="1" max="31" placeholder="Day" required></div>
+              <div class="field"><label class="sr-only" for="i-year">Year</label><input id="i-year" name="date-year" type="number" min="2025" max="2100" placeholder="Year" required></div>
+            </div>
+          </fieldset>
+          <div class="field"><label for="i-time">Time of Service/Event</label><input id="i-time" type="time" name="event-time"></div>
+          <div class="field"><label for="i-event">Name of Event/Conference *</label><input id="i-event" type="text" name="event-name" required></div>
+          <div class="field"><label for="i-theme">Theme of event *</label><input id="i-theme" type="text" name="event-theme" required></div>
+          <fieldset class="field radio-list">
+            <legend>Will there be additional speakers? *</legend>
+            <label><input type="radio" name="additional-speakers" value="Yes" required> Yes</label>
+            <label><input type="radio" name="additional-speakers" value="No"> No</label>
+          </fieldset>
+          <fieldset>
+            <legend class="sr-only">Where will the event be held?</legend>
+            <div class="field"><label for="i-country">Country/Region *</label><select id="i-country" name="event-country" required><option value="" selected></option><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Jamaica</option><option>Bahamas</option><option>Trinidad and Tobago</option><option>Nigeria</option><option>Ghana</option><option>South Africa</option><option>Kenya</option><option>Australia</option><option>Other</option></select></div>
+          <div class="field"><label for="i-eaddr">Address *</label><input id="i-eaddr" type="text" name="event-address" required></div>
+          <div class="field"><label for="i-ecity">City *</label><input id="i-ecity" type="text" name="event-city" required></div>
+          <div class="field"><label for="i-ezip">ZIP / Postal code *</label><input id="i-ezip" type="text" name="event-zip" required></div>
+          </fieldset>
+          <div class="field"><label for="i-budget">What Is the allocated budget for the event? *</label><input id="i-budget" type="text" name="budget" required></div>
+          <div class="field"><label for="i-airport">Closest airport to location/event site? *</label><input id="i-airport" type="text" name="closest-airport" required></div>
+          <button class="btn submit" type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">Copyright &copy; 2025, Zelda C. Lewis. All rights reserved.</footer>
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+      var nav = document.getElementById('site-nav');
+      var open = nav.classList.toggle('open');
+      this.setAttribute('aria-expanded', open);
+    });
+    (function () {
+      var els = document.querySelectorAll('[data-fx]');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('fx-in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('fx-in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.15 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+</html>

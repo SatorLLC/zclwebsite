@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABOUT | Zelda Lewis</title>
+  <meta name="description" content="Prophet Zelda Lewis — prophetic preacher, teacher and prayer warrior. A voice of healing, power, and prophetic prayer.">
+  <meta property="og:title" content="ABOUT | Zelda Lewis">
+  <meta property="og:description" content="Prophet Zelda Lewis — prophetic preacher, teacher and prayer warrior. A voice of healing, power, and prophetic prayer.">
+  <meta property="og:url" content="https://zlmin.com/about/">
+  <meta property="og:site_name" content="Zelda Lewis">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zlmin.com/images/home-hero.webp">
+  <link rel="canonical" href="https://zlmin.com/about/">
+  <link rel="icon" href="/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Nunito+Sans:ital,wght@0,300;0,800;1,300&family=Open+Sans:wght@400;700&family=Oswald:wght@400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to Main Content</a>
+  <header class="site-header">
+    <div class="stage">
+      <a class="logo" href="/">ZELDA C. LEWIS</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav">
+        <a href="/">HOME</a>
+        <a href="/about/" aria-current="page">ABOUT</a>
+        <a href="/bloom-brunch/">BLOOM BRUNCH</a>
+        <a href="/invite-zlm/">INVITE ZLM</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="about-hero">
+      <img class="cover" src="/images/about-hero.webp" alt="Prophet Zelda Lewis in prayer" fetchpriority="high">
+      <svg class="divider" viewBox="0 0 1440 192" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 Q720 384 1440 0 L1440 192 L0 192 Z" fill="#FBF6ED"/></svg>
+      <div class="title">
+        <h1 data-fx="expand">ZELDA LEWIS</h1>
+        <p class="sub" data-fx="fold">PROPHETIC PREACHER, TEACHER and PRAYER WARRIOR</p>
+      </div>
+    </section>
+
+    <section class="about-body">
+      <div class="stage">
+        <p><b>Prophet Zelda Lewis</b> is a passionate preacher, prophetic teacher, and relentless prayer warrior, called to ignite faith and healing in the Kingdom of God. A native of St. Rose, Louisiana, she now calls North Dallas, Texas, home. She is a devoted mother to four incredible children: John, Victoria, Joshua, and Jadon.</p>
+        <p>With over 25 years of ministry alongside her husband, Apostle Horace Lewis, Prophet Zelda has faithfully served the body of Christ. Together, they pastored Word of Liberty Christian Fellowship and Kingdom Advancers Outreach for more than two decades, transforming lives throughout the River Region of Louisiana.</p>
+        <div class="about-cols">
+          <div class="left">
+            <p>Though she holds a Doctorate in Pharmacy from Xavier University (1990) and a Master’s in Public Health from Tulane University (1995), her greatest commission came in 1996 when God gave her a mandate: “Go, heal My people.”Anchored in John 6:63, “…the words that I speak, they are spirit, and they are life,” she embraced her prophetic calling and was ordained in 2001 by Apostle Willie Wooten of Gideon Christian Fellowship.</p>
+            <p>For over two decades, Prophet Zelda has been a trusted voice in prophetic prayer and intercession. She equips and empowers believers through her 9-month Prophetic Mentoring Program (PMP), training them to hear God’s voice, move in the prophetic, and pray prayers that shift atmospheres and release breakthroughs.</p>
+            <p>Her ministry has been marked by <b>miraculous healings</b>—testimonies of breast cancer disappearing, brain tumors vanishing, heart conditions being restored, and the barren giving birth against all odds. She has witnessed marriages reconciled, minds renewed, and destinies unlocked by the power of God.</p>
+            <p><b>Prophet Zelda’s passion is healing—spirit, soul, and body.</b> She carries a relentless desire to see lives transformed, hearts healed, and God’s people walking in their divine purpose with power and authority.</p>
+          </div>
+          <div class="right">
+            <h2 data-fx="fade">A Voice of Healing, Power, and Prophetic Prayer</h2>
+            <blockquote data-fx="fade">It is the Spirit who gives life; the flesh profits nothing. The words that I speak to you are spirit, and they are life.</blockquote>
+            <cite>John 6:63 (NKJV)</cite>
+          </div>
+        </div>
+        <div class="about-actions">
+          <a class="btn primary" href="/invite-zlm/">INVITE ZLM | COMPLETE FORM</a>
+          <a class="btn outline" href="/bloom-brunch/">UPCOMING EVENTS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">Copyright &copy; 2025, Zelda C. Lewis. All rights reserved.</footer>
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+      var nav = document.getElementById('site-nav');
+      var open = nav.classList.toggle('open');
+      this.setAttribute('aria-expanded', open);
+    });
+    (function () {
+      var els = document.querySelectorAll('[data-fx]');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('fx-in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('fx-in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.15 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+</html>

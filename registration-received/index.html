@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration Received | Zelda Lewis</title>
+  <meta name="description" content="Bloom Brunch registration received.">
+  <meta property="og:title" content="Registration Received | Zelda Lewis">
+  <meta property="og:description" content="Bloom Brunch registration received.">
+  <meta property="og:url" content="https://zlmin.com/registration-received/">
+  <meta property="og:site_name" content="Zelda Lewis">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://zlmin.com/images/home-hero.webp">
+  <link rel="canonical" href="https://zlmin.com/registration-received/">
+  <link rel="icon" href="/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Nunito+Sans:ital,wght@0,300;0,800;1,300&family=Open+Sans:wght@400;700&family=Oswald:wght@400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to Main Content</a>
+  <header class="site-header">
+    <div class="stage">
+      <a class="logo" href="/">ZELDA C. LEWIS</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav">
+        <a href="/">HOME</a>
+        <a href="/about/">ABOUT</a>
+        <a href="/bloom-brunch/">BLOOM BRUNCH</a>
+        <a href="/invite-zlm/">INVITE ZLM</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="thanks">
+      <h1>You're Registered!</h1>
+      <p>Thank you for registering for the Bloom Women's Empowerment Brunch. Seats are $20 each.</p>
+      <a class="btn" href="/">BACK TO HOME</a>
+    </section>
+  </main>
+  <footer class="site-footer">Copyright &copy; 2025, Zelda C. Lewis. All rights reserved.</footer>
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+      var nav = document.getElementById('site-nav');
+      var open = nav.classList.toggle('open');
+      this.setAttribute('aria-expanded', open);
+    });
+    (function () {
+      var els = document.querySelectorAll('[data-fx]');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('fx-in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('fx-in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.15 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+</html>
