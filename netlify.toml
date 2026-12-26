@@ -1,0 +1,14 @@
+# Netlify settings for zeldaclewis.com
+# The site is plain HTML, so there is no build step.
+[build]
+  publish = "."
+
+# Security headers sent with every page
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
