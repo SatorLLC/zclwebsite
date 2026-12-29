@@ -377,6 +377,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .home-college h2 span { display: block; font-size: 30px; margin-bottom: 4px; }
 .home-college .college-term { margin-top: 12px; font-family: var(--cond); font-size: 24px; line-height: 1.4; color: #F6D58A; }
 .home-college .college-register { margin-top: 16px; width: 192px; height: 44px; display: flex; align-items: center; justify-content: center; background: var(--college-gold); color: #0B3320; font-weight: 600; font-size: 15px; letter-spacing: 0.1em; text-decoration: none; }
+.home-college .college-soon { margin-top: 16px; width: fit-content; padding: 10px 24px; border: 1px solid var(--college-gold); color: var(--college-gold); font-weight: 600; font-size: 15px; line-height: 22px; letter-spacing: 0.1em; }
 .home-college .college-register:hover { background: #FFDB85; }
 .home-college .college-register:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
