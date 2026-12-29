@@ -3,19 +3,17 @@
 A copy of the Wix site (zeldaclewis.wixsite.com/my-site-3) rebuilt as a plain static website. It needs no Wix, no database, and no build step.
 
 ```
-index.html                 Home
+index.html                 Home (includes the ZCL College section, #college)
 about/index.html           About
-bloom-brunch/index.html    Bloom Brunch + registration form
 invite-zlm/index.html      Invite ZLM booking form
 thank-you/                 Shown after the mailing-list or invite form is sent
-registration-received/     Shown after a brunch registration
 404.html                   "Page not found"
 css/site.css               All styling
 images/                    All images (WebP, optimized)
 netlify.toml               Netlify settings: no build step, security headers
 ```
 
-The page URLs (`/about`, `/bloom-brunch`, `/invite-zlm`) are the same as on Wix.
+The page URLs (`/about`, `/invite-zlm`) are the same as on Wix. The old Bloom Brunch page was removed; `/bloom-brunch/` redirects to the homepage.
 
 ---
 
@@ -36,22 +34,15 @@ The page URLs (`/about`, `/bloom-brunch`, `/invite-zlm`) are the same as on Wix.
 
 ## 3. Turn on form email notifications
 
-After the first deploy, Netlify finds the three forms by itself: `mailing-list`, `bloom-brunch-registration` and `invite-zlm`.
+After the first deploy, Netlify finds the two forms by itself: `mailing-list` and `invite-zlm`.
 
 - See submissions under **Site → Forms**.
 - To get an email for each new one, go to **Site configuration → Notifications → Emails and webhooks → Form submission notifications → Add notification → Email**.
 - The free plan includes 100 submissions a month.
 
-## 4. Collect the $20 brunch payment (optional)
+## 4. Updating the ZCL College section
 
-On Wix the payment was built into the form. A static site needs a payment link instead:
-
-1. Make a $20 payment link in **Stripe** (Payment Links), **PayPal**, **Square** or **Cash App**.
-2. Open `registration-received/index.html` and replace the "BACK TO HOME" button with:
-   ```html
-   <a class="btn pay" href="YOUR-PAYMENT-LINK">PAY $20 TO RESERVE MY SEAT</a>
-   ```
-People who register then go straight to the payment button.
+The college section is in `index.html`, inside `<section class="home-college" id="college">`. Its dates, times and Register link are plain text there. Its styles are at the end of `css/site.css`.
 
 ## 5. Editing text
 

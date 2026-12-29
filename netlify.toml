@@ -12,3 +12,9 @@
     X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+
+# The Bloom Brunch page was removed; old links land on the homepage
+[[redirects]]
+  from = "/bloom-brunch/*"
+  to = "/"
+  status = 301
