@@ -384,7 +384,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .home-college .college-schedule { height: auto; padding: 46px 0 50px; }
 .college-classes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 48px; }
 .home-college h3 { font-family: var(--cond); font-weight: 400; font-size: 26px; line-height: 1.4; color: var(--college-green); }
-.college-classes p { font-size: 15px; line-height: 1.5; }
+.college-classes p, .college-clinics p { font-size: 15px; line-height: 1.5; }
 .home-college .college-classes ul { margin-top: 14px; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; font-family: var(--serif); font-variant-numeric: lining-nums; font-size: 22px; line-height: 1.5; color: var(--college-green); }
 .college-foot { margin-top: 32px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px 24px; font-size: 15px; line-height: 1.5; }
 .college-foot .college-grad { font-family: var(--cond); font-size: 22px; line-height: 1.4; color: var(--college-green); }
@@ -410,4 +410,18 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 @media (max-width: 760px) {
   .college-classes { grid-template-columns: minmax(0, 1fr); row-gap: 30px; }
   .home-college .college-classes ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Class names, aligned rows across the three classes, and the clinics row */
+.college-classes > div { display: grid; grid-row: span 4; grid-template-rows: subgrid; align-content: start; }
+.college-classes ul { align-content: start; }
+.home-college .college-class-name { margin: 2px 0 8px; font-weight: 600; font-size: 17px; line-height: 1.4; }
+.college-clinics { margin-top: 30px; padding-top: 26px; border-top: 1px solid rgba(12, 72, 46, 0.25); display: flex; justify-content: space-between; align-items: center; gap: 14px 32px; }
+.home-college .college-clinics ul { list-style: none; display: flex; gap: 4px 36px; font-family: var(--serif); font-variant-numeric: lining-nums; font-size: 22px; line-height: 1.5; color: var(--college-green); }
+@media (max-width: 1000px) {
+  .college-clinics { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 760px) {
+  .college-classes > div { display: block; }
+  .home-college .college-clinics ul { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; }
 }
